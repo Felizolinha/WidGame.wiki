@@ -16,7 +16,7 @@ Framework desenvolvida por alunos do Bepid UCB, com propósito de proporcionar o
 - [ ] Scroll ao abrir pelo 3D Touch ?
 
 # Desenvolvedores
-|Nome|Github|
-|---|------|
-|Luis Gustavo Avelino de Lima Jacinto|[@luis-gustavo](https://github.com/luis-gustavo/)|
-|Matheus Felizola|[@Felizolinha](https://github.com/Felizolinha)|
+|Nome|Github|Email|
+|---|------|----|
+|Luis Gustavo Avelino de Lima Jacinto|[@luis-gustavo](https://github.com/luis-gustavo/)|luis.gustavo3013@hotmail.com|
+|Matheus Felizola|[@Felizolinha](https://github.com/Felizolinha)||
