@@ -19,4 +19,4 @@ Framework developed by Bepid UCB students, with the purpose of providing the use
 |Name|Github|Email|
 |---|------|----|
 |Luis Gustavo Avelino de Lima Jacinto|[@luis-gustavo](https://github.com/luis-gustavo/)|luis.gustavo3013@hotmail.com|
-|Matheus Felizola|[@Felizolinha](https://github.com/Felizolinha)||
+|Matheus Felizola Freires|[@Felizolinha](https://github.com/Felizolinha)|matheusbsb2009@hotmail.com|
