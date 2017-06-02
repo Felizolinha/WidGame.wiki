@@ -1,22 +1,22 @@
 # WidGame
-Framework desenvolvida por alunos do Bepid UCB, com propósito de proporcionar o uso da framework *SpriteKit* para criação de jogos em widget para dispositivos iOS.
+Framework developed by Bepid UCB students, with the purpose of providing the use of *SpriteKit* framework for creating widget games for iOS devices.
 
-# Funcionalidades
+# Features
 
-- [ ] Criar uma view própria(WGView).
+- [ ] Create your own view(WGView).
 
-- [ ] Documentar eventos para quando o Widget aparecer e desaparecer.
+- [ ] Document events for when the Widget appears and disappears.
 
-- [ ] Alterar altura da view programaticamente.
+- [ ] Change view height programmatically.
 
-- [ ] Organizar o jogo por meio de estados 
+- [ ] Organize the game through states.
 
-- [ ] Detecção de onde o jogo foi aberto(Notification Center ou 3D Touch) ?
+- [ ] Detection of where the game was opened (Notification Center or 3D Touch)?
 
-- [ ] Scroll ao abrir pelo 3D Touch ?
+- [ ] Scroll when opening by 3D Touch?
 
-# Desenvolvedores
-|Nome|Github|Email|
+# Developers
+|Name|Github|Email|
 |---|------|----|
 |Luis Gustavo Avelino de Lima Jacinto|[@luis-gustavo](https://github.com/luis-gustavo/)|luis.gustavo3013@hotmail.com|
 |Matheus Felizola|[@Felizolinha](https://github.com/Felizolinha)||
