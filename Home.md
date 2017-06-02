@@ -15,6 +15,13 @@ Framework developed by Bepid UCB students, with the purpose of providing the use
 
 - [ ] Scroll when opening by 3D Touch?
 
+- [ ] Document what happens when passed height is greater then maximum widget height of the device.
+
+- [ ] Document max size of widgets
+https://stackoverflow.com/questions/24815957/maximum-height-of-ios-8-today-extension
+
+
+
 # Developers
 |Name|Github|Email|
 |---|------|----|
